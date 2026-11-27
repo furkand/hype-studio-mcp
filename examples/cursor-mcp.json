@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hype-studio": {
+      "url": "https://hypestudio.ai/api/video-studio/mcp"
+    }
+  }
+}

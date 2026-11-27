@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hype-studio": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://hypestudio.ai/api/video-studio/mcp"]
+    }
+  }
+}

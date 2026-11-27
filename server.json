@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.hypestudio/video-studio",
+  "title": "Hype Studio",
+  "description": "Create faceless short-video series for Shorts, TikTok and Reels, and manage their posting calendar.",
+  "version": "1.1.0",
+  "websiteUrl": "https://hypestudio.ai/en/ai-social-media-manager",
+  "icons": [{ "src": "https://hypestudio.ai/video-studio/mcp/ikon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://hypestudio.ai/api/video-studio/mcp" }]
+}
