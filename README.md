@@ -1,5 +1,7 @@
 # Hype Studio MCP server
 
+[![Hype Studio MCP connector](https://glama.ai/mcp/connectors/ai.hypestudio/video-studio/badges/score.svg)](https://glama.ai/mcp/connectors/ai.hypestudio/video-studio)
+
 The official remote [Model Context Protocol](https://modelcontextprotocol.io) server for [Hype Studio](https://hypestudio.ai/en). Hype Studio is an AI studio that makes faceless short-video series for YouTube Shorts, TikTok and Instagram Reels. It writes the script, adds the voice-over, visuals and captions, and does the edit.
 
 Once you connect it, you can run your studio from ChatGPT, Claude, Cursor, VS Code or any other MCP client, just by chatting. You can:
